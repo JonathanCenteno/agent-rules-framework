@@ -1,0 +1,6 @@
+[
+ {
+  "pattern": "favicon\\.ico",
+  "why": "The prototype has no favicon; the browser asks for one on every page and gets a 404. Harmless."
+ }
+]

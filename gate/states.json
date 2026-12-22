@@ -1,0 +1,4 @@
+{
+ "_how": "States behind a click that the design lead corrected at least once, opened on every run besides the ones the gate finds by itself. One entry each: the address, the words to click in order, and why. If the address or the words are gone, the gate only says so (NOTE). Example: {\"route\": \"/orders/123\", \"click\": [\"Edit details\"], \"why\": \"two red buttons in the window that opens\"}",
+ "states": []
+}

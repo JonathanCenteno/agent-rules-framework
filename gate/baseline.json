@@ -1,0 +1,12 @@
+{
+ "_note": "Written by `gate.py --update-baseline` (design lead only) and read only by `--mode full`. Empty here: create your own from a commit you accept.",
+ "version": 1,
+ "commit": null,
+ "created": null,
+ "viewport": "1440x900",
+ "routes": [],
+ "only-f0": {},
+ "not-broken": {},
+ "clickable": {},
+ "nothing-lost": {}
+}

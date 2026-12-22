@@ -1,0 +1,4 @@
+{
+ "_how": "Texts the design lead asked never to show. One entry per phrase: the exact words (capitals count, spaces may be line breaks), why, in the design lead's words where possible, and the date. The gate looks for them in every .ts/.tsx file under src, outside comments. Example entry: {\"text\": \"Coming soon\", \"why\": \"the design lead asked never to promise features on screen\", \"added\": \"2026-01-01\"}",
+ "texts": []
+}

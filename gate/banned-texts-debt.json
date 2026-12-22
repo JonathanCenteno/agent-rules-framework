@@ -1,0 +1,3 @@
+{
+ "_note": "Banned texts already in main when they were listed in banned-texts.json: {\"src/pages/x.tsx\": [\"the whole line, as it is\"]}. Known debt, so copies made from main are not blocked; the copy that removes one deletes its line here. Only read with --mode full."
+}

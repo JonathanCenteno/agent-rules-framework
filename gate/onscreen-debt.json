@@ -1,0 +1,5 @@
+{
+ "_note": "On-screen findings already in main when their detector was added, so copies made from main are not blocked by them. Not the baseline: only the design lead rewrites that. \"any_route\": {finding key: why} counts on every screen (a menu shown on many screens); \"routes\": {address: {finding key: count}} only on that screen. A copy that fixes one deletes its line. Only read with --mode full.",
+ "any_route": {},
+ "routes": {}
+}

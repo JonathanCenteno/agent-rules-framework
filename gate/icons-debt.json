@@ -1,0 +1,5 @@
+{
+ "_note": "Hand-drawn <svg> and solid icons already in main when the rules hand-svg and filled-icon were added: {rule: {\"src/pages/x.tsx\": [\"the whole line, as it is\"]}}. A copy that fixes one deletes its line. Only read with --mode full.",
+ "filled-icon": {},
+ "hand-svg": {}
+}
